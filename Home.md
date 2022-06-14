@@ -11,7 +11,7 @@ You can help to improve FIESTA by become a contributor, developing [code](https:
 ### [Download FIESTA now](#Downloads)
 
 ## News 
-* 2022-06-14 - The hosting platform for FIESTA at TU-Dresden was shutdown, therefore we switched hosting of the project to the GitHub repository.
+* 2022-06-14 - The hosting platform for FIESTA at TU-Dresden was shut down, therefore we switched hosting of the project to the GitHub repository.
 * 2019-07-23 - Update to Matlab 2018a and release of 1.6.0, which includes the data analysis for single molecular motor proteins as described in [Biophysical Journal, Volume 113, Issue 11](https://www.cell.com/biophysj/fulltext/S0006-3495(17)31036-6)
 * 2015-08-19 - Update to MATLAB 2015a and release of 1.04.0000 
 * 2015-07-02 - Extended update to 1.03.0002 (no new MCR!) 
