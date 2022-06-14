@@ -8,7 +8,7 @@ The program is able to detect both point-like (e.g. molecules, beads) and elonga
 
 You can help to improve FIESTA by become a contributor, developing [code](https://github.com/fiesta-tud/FIESTA) or writing your own tutorials in the [wiki](https://github.com/fiesta-tud/FIESTA/wiki). If you encounter bugs or want to request enhancements please see the [Issues](https://github.com/fiesta-tud/FIESTA/issues) tab.
 
-[Downloads]
+[Download FIESTA now](#Downloads)
 
 ## News 
 
