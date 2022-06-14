@@ -38,5 +38,5 @@ _requires Mac OS X 10.11.x or above_
 _requires MATLAB 2018a and the image processing, optimization, curve fitting, statistics and parallel computing toolbox_
 
 ## License
-FIESTA is released under the (General Public License 3.0)[http://www.gnu.org/licenses/gpl-3.0-standalone.html]
+FIESTA is released under the (General Public License 3.0)[http://www.gnu.org/licenses/gpl-3.0-standalone.html)  
 Download the FIESTA Academic License [here](https://cloudstore.zih.tu-dresden.de/index.php/s/moNdSZL0HktTbZ2).   
