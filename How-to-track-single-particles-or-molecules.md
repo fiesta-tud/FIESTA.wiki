@@ -1,4 +1,4 @@
-![](ConfigOnlyMolecules.jpg "ConfigOnlyMolecules.jpg") This tutorial
+![](images/ConfigOnlyMolecules.jpg "ConfigOnlyMolecules.jpg") This tutorial
 will describe on how to track molecules or particles in FIESTA:
 
 1.  FIESTA determines the type of object to be tracked via the [area
