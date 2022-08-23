@@ -32,7 +32,7 @@ in the grayscale image as seen below:
 | <figure>
  [[images/ThresholdTutorialNorm.jpg]]
  </figure>                                                               | <figure>
-                                                                           [[images/ThresholdTutorialAutomatic.jpg"]]
+                                                                           [[images/ThresholdTutorialAutomatic.jpg]]
                                                                           </figure>                                                       | <figure>
                                                                                                                                             [[images/ThresholdTutorialGood.jpg]]
                                                                                                                                            </figure>                                                               |
