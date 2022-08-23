@@ -1,3 +1,3 @@
-[[**Home**]]
+[[Home]]
 ### [[Downloads]]
 ### [[Documentation]]
