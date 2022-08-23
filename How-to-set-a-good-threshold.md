@@ -27,6 +27,9 @@ in the grayscale image as seen below:
 [[images/ThresholdTutorialNorm.jpg]]
 [[images/ThresholdTutorialAutomatic.jpg]]
 
+<img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialNorm.jpg" title="bla"
+ width="350" alt="bla"/>
+
 |                                                                        |                                                                |                                                                        |
 |------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
 | <figure>
