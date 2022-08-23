@@ -1,6 +1,6 @@
-[[Home]]
-[[Downloads]]
-[[Documentation]]
-[Tutorials](Documentation#Tutorials "wikilink")
-[[Contact]]
+* [[Home]]
+* [[Downloads]]
+* [[Documentation]]
+* [Tutorials](Documentation#Tutorials "wikilink")
+* [[Contact]]
 
