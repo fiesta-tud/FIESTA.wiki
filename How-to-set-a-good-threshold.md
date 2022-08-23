@@ -1,7 +1,6 @@
 FIESTA determines the initial location of objects (type and
 feature) according to the threshold image that can be accessed via the
-<img src="bThresholdMode.png" title="bThresholdMode.png" width="20"
-alt="bThresholdMode.png" /> button. Therefore, setting a good threshold
+[[images/bThresholdMode.png]] button. Therefore, setting a good threshold
 is very important in the tracking process. Minor changes to the
 threshold level will not influence the tracking results, but a bad
 threshold setting could lead to false positives, separated filaments or
@@ -18,10 +17,8 @@ the [Threshold Mode](Configuration#Intensity "wikilink") is set to
 Filter](Configuration#Filter_for_thresholding "wikilink") is set on
 **average before**. By using the buttons in the toolbar you can switch
 between the grayscale mode
-<img src="bNormalMode.png" title="bNormalMode.png" width="20"
-alt="bNormalMode.png" /> and the threshold mode
-<img src="bThresholdMode.png" title="bThresholdMode.png" width="20"
-alt="bThresholdMode.png" />. Every time you open an image stack FIESTA
+[[images/bNormalMode.png]] and the threshold mode
+[[images/bThresholdMode.png]]. Every time you open an image stack FIESTA
 will automatically calculate an initial threshold which you can then
 adjust via the sliders in the [Left
 Panel](Graphical_User_Interface#Scale-bar_Panel "wikilink"). Find a good
@@ -31,8 +28,7 @@ in the grayscale image as seen below:
 |                                                                        |                                                                |                                                                        |
 |------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
 | <figure>
- <img src="ThresholdTutorialNorm.jpg" title="ThresholdTutorialNorm.jpg"
- width="350" alt="ThresholdTutorialNorm.jpg" />
+ [[images/ThresholdTutorialNorm.jpg]]
  <figcaption aria-hidden="true">ThresholdTutorialNorm.jpg</figcaption>
  </figure>                                                               | <figure>
                                                                           <img src="ThresholdTutorialAutomatic.jpg"
