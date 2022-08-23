@@ -29,8 +29,7 @@ in the grayscale image as seen below:
 
 | 1 | 2 |3 |
 |---|---|---|
- | <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialNorm.jpg" title="bla"
- width="350" alt="bla"/> | <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialAutomatic.jpg" title="bla" width="350" alt="bla"/> | <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialGood.jpg" title="bla" width="350" alt="bla"/> |
+| <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialNorm.jpg" title="bla" width="350" alt="bla"/> | <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialAutomatic.jpg" title="bla" width="350" alt="bla"/> | <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialGood.jpg" title="bla" width="350" alt="bla"/> |
 
 |                                                                        |                                                                |                                                                        |
 |------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
