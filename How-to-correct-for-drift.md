@@ -10,7 +10,8 @@ The correction procedure is as follows:
 3. Set selected objects as "Drift Control" (this overrides previous
 Drift Controls, if given). You can also "Set Drift Control" by
 right-clicking the selected molecules, which has the same effect.
-![](Set_drift_control.jpg "Set_drift_control.jpg") 4. Tick the control
+![](Set_drift_control.jpg "Set_drift_control.jpg") 
+4. Tick the control
 box "Subtract Drift". This will correct every track for drift. You can
 also correct drift for single tracks if you open their corresponding
 data window. In this example, the shown molecule was the only drift
