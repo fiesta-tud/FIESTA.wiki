@@ -45,19 +45,6 @@ will be tracked as filaments.
 |---|---|
 | [[images/ThresholdTutorialHigh.jpg]] | [[images/ThresholdTutorialLow.jpg]] |
 
-|                                                                        |                                                                      |
-|------------------------------------------------------------------------|----------------------------------------------------------------------|
-| <figure>
- <img src="ThresholdTutorialHigh.jpg" title="ThresholdTutorialHigh.jpg"
- width="350" alt="ThresholdTutorialHigh.jpg" />
- <figcaption aria-hidden="true">ThresholdTutorialHigh.jpg</figcaption>
- </figure>                                                               | <figure>
-                                                                          <img src="ThresholdTutorialLow.jpg" title="ThresholdTutorialLow.jpg"
-                                                                          width="350" alt="ThresholdTutorialLow.jpg" />
-                                                                          <figcaption aria-hidden="true">ThresholdTutorialLow.jpg</figcaption>
-                                                                          </figure>                                                             |
-| Threshold level too high                                               | Threshold level too low                                              |
-
 ## Adjusting for photobleaching
 
 In many experiments that use organic fluorophores photobleaching is a
@@ -70,6 +57,14 @@ intensity** in the [Configuration](Configuration#Intensity "wikilink")
 will adopted for this photobleaching. Here, the threshold value for the
 individual frames will be calculated in relation to the mean intensity
 of the whole image:
+
+| Beginning  | Middle  | End |
+|---|---|---|
+| [[images/ThresholdTutorialNormBegin.jpg]] | [[images/ThresholdTutorialNormMiddle.jpg]] | [[images/ThresholdTutorialNormEnd.jpg]] |
+| | Grayscale Images | |
+| [[images/ThresholdTutorialConstantBegin.jpg]] | [[images/ThresholdTutorialConstantMiddle.jpg]] | [[images/ThresholdTutorialConstantEnd.jpg]] |
+| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity** | |
+
 
 |                                                                    |                                                                                                      |                                                                          |
 |--------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
