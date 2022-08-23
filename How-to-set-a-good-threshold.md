@@ -14,14 +14,14 @@ tracking.
 The default settings in FIESTA are set for images with a high SNR. Here
 the [Threshold Mode](Configuration#Intensity "wikilink") is set to
 **constant intensity** and the [Threshold
-Filter](Configuration#Filter_for_thresholding "wikilink") is set on
+Filter](Configuration#Filter-for-thresholding "wikilink") is set on
 **average before**. By using the buttons in the toolbar you can switch
 between the grayscale mode
 [[images/bNormalMode.png]] and the threshold mode
 [[images/bThresholdMode.png]]. Every time you open an image stack FIESTA
 will automatically calculate an initial threshold which you can then
 adjust via the sliders in the [Left
-Panel](Graphical_User_Interface#Scale-bar_Panel "wikilink"). Find a good
+Panel](Graphical-User-Interface#Scale-bar-Panel "wikilink"). Find a good
 threshold where the binary image includes all objects that are visible
 in the grayscale image as seen below:
 
@@ -82,7 +82,7 @@ For experiments that have a low Signal-to-Noise-Ration (SNR) we
 implemented filters that are applied to the threshold image to filter
 out noise or connect broken filaments. Even though these filters are
 especially efficient for low SNR, the default [Threshold
-Filter](Configuration#Filter_for_thresholding "wikilink") setting for
+Filter](Configuration#Filter-for-thresholding "wikilink") setting for
 tracking is set to **average before**. The following images compare the
 three different filter for low SNR images (simulated filaments):
 
