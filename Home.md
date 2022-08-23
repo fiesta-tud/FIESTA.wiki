@@ -28,7 +28,7 @@ You can help to improve FIESTA by become a contributor, developing [code](https:
 - [Tutorials](Documentation#Tutorials "wikilink")
 - [Frequently Asked
   Questions](Documentation#Frequently_Asked_Questions "wikilink")
-- [Contact Information](Contact_Information "wikilink")
+- [Contact Information](Contact-Information "wikilink")
 
 ## Downloads
 ### [Windows(64-bit)](https://cloudstore.zih.tu-dresden.de/index.php/s/74WVl8g3LymKlcn)
