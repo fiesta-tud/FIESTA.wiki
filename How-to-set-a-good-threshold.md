@@ -24,27 +24,11 @@ adjust via the sliders in the [Left
 Panel](Graphical_User_Interface#Scale-bar_Panel "wikilink"). Find a good
 threshold where the binary image includes all objects that are visible
 in the grayscale image as seen below:
-[[images/ThresholdTutorialNorm.jpg]]
-[[images/ThresholdTutorialAutomatic.jpg]]
 
 | Grayscale Image | Initial Threshold Image | Adjusted Threshold Image   |
 |---|---|---|
 | [[images/ThresholdTutorialNorm.jpg]] | [[images/ThresholdTutorialAutomatic.jpg]] | [[images/ThresholdTutorialGood.jpg]] |
-
-|                                                                        |                                                                |                                                                        |
-|------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
-| <figure>
-![](images/ThresholdTutorialNorm.jpg){:height="36px" width="36px"}.
- <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialNorm.jpg" title="bla"
- width="350" alt="bla"/>
- <figcaption aria-hidden="true">ThresholdTutorialNorm.jpg</figcaption>
- </figure>                                                               | <figure>
-                                                                           [[images/ThresholdTutorialAutomatic.jpg]]
-                                                                          </figure>                                                       | <figure>
-                                                                                                                                            [[images/ThresholdTutorialGood.jpg]]
-                                                                                                                                           </figure>                                                               |
-| Grayscale Image                                                        | Initial Threshold Image                                        | Adjusted Threshold Image                                               |
-
+                                 |
 *Note that the area of an object in the threshold image might define
 whether a single-molecule or filament will be tracked. Check the
 [Threshold Area](Configuration#Area "wikilink") setting in the
@@ -56,6 +40,10 @@ threshold too low FIESTA might create false positives (depending on the
 noise) or create false filament clusters. Here, single molecules with an
 threshold area above the [Area Threshold](Configuration#Area "wikilink")
 will be tracked as filaments.
+
+| Threshold level too high | Threshold level too low  |
+|---|---|
+| [[images/ThresholdTutorialHigh.jpg]] | [[images/ThresholdTutorialLow.jpg]] |
 
 |                                                                        |                                                                      |
 |------------------------------------------------------------------------|----------------------------------------------------------------------|
