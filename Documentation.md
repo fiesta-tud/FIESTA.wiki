@@ -40,7 +40,7 @@ developed and tested in MATLAB 2018a.*
 ## Getting started with FIESTA
 
 1.  Start FIESTA to open the [Graphical User
-    Interface](Graphical_User_Interface "wikilink").
+    Interface](Graphical-User-Interface "wikilink").
 2.  Load your image data (Data \> Open Stack).
     *Only Metamorph Stacks or multilayer TIFF files are supported.*
 3.  Enter plane time difference (only for TIFF files) and pixel size in
