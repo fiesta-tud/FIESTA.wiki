@@ -1,5 +1,5 @@
 ### [[Home]]
 ### [[Downloads]]
 ### [[Documentation]]
-[**Tutorials**](Documentation#Tutorials "wikilink")
+### [Tutorials](Documentation#Tutorials "wikilink")
 
