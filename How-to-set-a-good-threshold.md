@@ -27,7 +27,7 @@ in the grayscale image as seen below:
 [[images/ThresholdTutorialNorm.jpg]]
 [[images/ThresholdTutorialAutomatic.jpg]]
 
-| 1 | 2 |3 |
+| Grayscale Image | Initial Threshold Image | Adjusted Threshold Image   |
 |---|---|---|
 | [[images/ThresholdTutorialNorm.jpg]] | [[images/ThresholdTutorialAutomatic.jpg]] | [[images/ThresholdTutorialGood.jpg]] |
 
