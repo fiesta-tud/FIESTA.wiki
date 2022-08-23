@@ -105,6 +105,10 @@ to either track only the objects of interest or disregard regions with
 bright probes. This will reduce the analysis time and prevent false
 positives:
 
+|Grayscale Image|Global Threshold Image for bright probes|Threshold Image for regions |
+|---|---|---|
+| [[images/ThresholdTutorialDualIntensityNorm.jpg]] | [[images/ThresholdTutorialDualIntensityGlobal.jpg]] | [[images/ThresholdTutorialDualIntensityRegional.jpg]] |
+
 |                                                                        |                                                                          |                                                                            |
 |------------------------------------------------------------------------|--------------------------------------------------------------------------|----------------------------------------------------------------------------|
 | <figure>
