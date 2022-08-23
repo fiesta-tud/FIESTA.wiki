@@ -32,15 +32,9 @@ in the grayscale image as seen below:
 | <figure>
  [[images/ThresholdTutorialNorm.jpg]]
  </figure>                                                               | <figure>
-                                                                          <img src="ThresholdTutorialAutomatic.jpg"
-                                                                          title="ThresholdTutorialAutomatic.jpg" width="350"
-                                                                          alt="ThresholdTutorialAutomatic.jpg" />
-                                                                          <figcaption
-                                                                          aria-hidden="true">ThresholdTutorialAutomatic.jpg</figcaption>
+                                                                           [[images/ThresholdTutorialAutomatic.jpg"]]
                                                                           </figure>                                                       | <figure>
-                                                                                                                                           <img src="ThresholdTutorialGood.jpg" title="ThresholdTutorialGood.jpg"
-                                                                                                                                           width="350" alt="ThresholdTutorialGood.jpg" />
-                                                                                                                                           <figcaption aria-hidden="true">ThresholdTutorialGood.jpg</figcaption>
+                                                                                                                                            [[images/ThresholdTutorialGood.jpg]]
                                                                                                                                            </figure>                                                               |
 | Grayscale Image                                                        | Initial Threshold Image                                        | Adjusted Threshold Image                                               |
 
