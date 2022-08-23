@@ -77,7 +77,7 @@ not be meaningful. Therefore, diffusing particles should be tracked with
 ## Models for tracking single molecules and particles ##
 
 | Symmetric two-dimensional Gaussian | Stretched two-dimensional Gaussian | Symmetric Gaussian with Gaussian Ring |
-|---|---|---|
+|:---:|:---:|:---:|
 | [[images/SymGauss.jpg]]   | [[images/StrGauss.jpg]]   | [[images/RingGauss.jpg]]    |
 
 FIESTA offers three different models to tracking single molecules and
