@@ -22,7 +22,7 @@ You can help to improve FIESTA by become a contributor, developing [code](https:
 
 ## Documentation 
 * What you need to know about image processing using FIESTA 
-* [Installing FIESTA](Documentation#Installing FIESTA "wikilink") 
+* [Installing FIESTA](Documentation#Installing-FIESTA "wikilink") 
 * [[Documentation#Getting started with FIESTA|Getting started with FIESTA]] 
 * [[Documentation#Tutorials|Tutorials]] 
 * [[Documentation#Frequently Asked Questions|Frequently Asked Questions]] 
