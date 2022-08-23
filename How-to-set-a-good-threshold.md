@@ -58,14 +58,16 @@ will adopted for this photobleaching. Here, the threshold value for the
 individual frames will be calculated in relation to the mean intensity
 of the whole image:
 
-|' Beginning '|'  Middle  '|'   End   '|
+|Beginning|Middle|End|
 |---|---|---|
 | [[images/ThresholdTutorialNormBegin.jpg]] | [[images/ThresholdTutorialNormMiddle.jpg]] | [[images/ThresholdTutorialNormEnd.jpg]] |
 | | Grayscale Images | |
 | [[images/ThresholdTutorialConstantBegin.jpg]] | [[images/ThresholdTutorialConstantMiddle.jpg]] | [[images/ThresholdTutorialConstantEnd.jpg]] |
-| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity** | |
+| | | |
 | [[images/ThresholdTutorialRelativeBegin.jpg]] | [[images/ThresholdTutorialRelativeMiddle.jpg]] | [[images/ThresholdTutorialRelativeEnd.jpg]] |
-| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity**| |                                                                     
+| | | |                                                                     
+Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity**
+Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity**
 
 ## Threshold Filter
 
