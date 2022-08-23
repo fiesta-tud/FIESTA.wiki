@@ -28,7 +28,7 @@ in the grayscale image as seen below:
 | Grayscale Image | Initial Threshold Image | Adjusted Threshold Image   |
 |---|---|---|
 | [[images/ThresholdTutorialNorm.jpg]] | [[images/ThresholdTutorialAutomatic.jpg]] | [[images/ThresholdTutorialGood.jpg]] |
-                                 |
+                                 
 *Note that the area of an object in the threshold image might define
 whether a single-molecule or filament will be tracked. Check the
 [Threshold Area](Configuration#Area "wikilink") setting in the
