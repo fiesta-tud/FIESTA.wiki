@@ -30,7 +30,9 @@ in the grayscale image as seen below:
 |                                                                        |                                                                |                                                                        |
 |------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
 | <figure>
- [[images/ThresholdTutorialNorm.jpg]]
+ <img src="images/ThresholdTutorialNorm.jpg"
+ width="350" />
+ <figcaption aria-hidden="true">ThresholdTutorialNorm.jpg</figcaption>
  </figure>                                                               | <figure>
                                                                            [[images/ThresholdTutorialAutomatic.jpg]]
                                                                           </figure>                                                       | <figure>
