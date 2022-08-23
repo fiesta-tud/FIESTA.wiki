@@ -65,7 +65,7 @@ of the whole image:
 | [[images/ThresholdTutorialConstantBegin.jpg]] | [[images/ThresholdTutorialConstantMiddle.jpg]] | [[images/ThresholdTutorialConstantEnd.jpg]] |
 | | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity** | |
 | [[images/ThresholdTutorialRelativeBegin.jpg]] | [[images/ThresholdTutorialRelativeMiddle.jpg]] | [[images/ThresholdTutorialRelativeEnd.jpg]] |
-| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity** | |    
+| <td colspan=3>triple Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity** |    
 
 ## Threshold Filter
 
