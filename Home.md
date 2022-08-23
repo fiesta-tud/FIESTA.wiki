@@ -25,7 +25,7 @@ You can help to improve FIESTA by become a contributor, developing [code](https:
 - [Installing FIESTA](Documentation#Installing_FIESTA "wikilink")
 - [Getting started with FIESTA](Documentation#Getting_started_with_FIESTA "wikilink")
 - [Tutorials](Documentation#Tutorials "wikilink")
-- [Frequently Asked Questions](Documentation#Frequently-Asked-Questions "wikilink")
+- [Frequently Asked Questions](Frequently-Asked-Questions "wikilink")
 - [Contact Information](Contact-Information "wikilink")
 
 ## Downloads
