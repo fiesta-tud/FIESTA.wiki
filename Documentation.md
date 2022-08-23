@@ -44,10 +44,9 @@ developed and tested in MATLAB 2018a.*
 2.  Load your image data (Data \> Open Stack).
     *Only Metamorph Stacks, ND, ND2, CZI, or multilayer TIFF files are supported.*
 3.  Enter plane time difference (only for TIFF files) and pixel size in
-    nm.
+    nm.!
 4.  You can adjust contrast in the normal grayscale mode
-    <img src="bNormalMode.png" title="bNormalMode.png" width="20"
-    alt="bNormalMode.png" /> with the sliders in the left panel.
+    [[bNormalMode.png]] with the sliders in the left panel.
 5.  Scroll through the images in your stack with the slider on the top
     of the center panel or go to a specific image by entering the frame
     number in the textbox (top right of the center panel).
