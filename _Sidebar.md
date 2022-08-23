@@ -2,5 +2,5 @@
 ### [[Downloads]]
 ### [[Documentation]]
 ### [Tutorials](Documentation#Tutorials "wikilink")
-### [[Contact]]
+### [[Contact-Information]]
 
