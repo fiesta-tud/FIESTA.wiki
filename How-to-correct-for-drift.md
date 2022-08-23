@@ -5,7 +5,7 @@ separately.
 
 The correction procedure is as follows:
 
-1\. Track static objects
+1. Track static objects
 2. Load the tracks, select them
 3. Set selected objects as "Drift Control" (this overrides previous
 Drift Controls, if given). You can also "Set Drift Control" by
