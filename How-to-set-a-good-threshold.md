@@ -29,7 +29,6 @@ in the grayscale image as seen below:
 |------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
 | <figure>
  [[images/ThresholdTutorialNorm.jpg]]
- <figcaption aria-hidden="true">ThresholdTutorialNorm.jpg</figcaption>
  </figure>                                                               | <figure>
                                                                           <img src="ThresholdTutorialAutomatic.jpg"
                                                                           title="ThresholdTutorialAutomatic.jpg" width="350"
