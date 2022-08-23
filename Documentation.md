@@ -1,6 +1,6 @@
 This section extensively describes the usage of FIESTA. You can help to
 improve FIESTA by adding to the wiki, just log in or sign up
-[here](https://www.bcube-dresden.de/fiesta/w/index.php?title=Special:UserLogin).
+to GitHub and request to become a contributor.
 
 ## What you need to know about image processing using FIESTA
 
