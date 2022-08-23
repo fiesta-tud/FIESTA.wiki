@@ -1,5 +1,3 @@
-__NOTOC__
-
 #### [Windows(64-bit)](https://cloudstore.zih.tu-dresden.de/index.php/s/74WVl8g3LymKlcn)
 
 #### [MacOSX](https://cloudstore.zih.tu-dresden.de/index.php/s/T2ysTWmSosmwpXU)
