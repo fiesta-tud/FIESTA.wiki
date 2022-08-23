@@ -61,4 +61,4 @@ configuration can be saved). Here, directed motion has several features
 that can be used to connect the tracks, but depolymerizing or static
 filaments might require different weights.
 
-= Experimental options for tracking filaments =
+## Experimental options for tracking filaments
