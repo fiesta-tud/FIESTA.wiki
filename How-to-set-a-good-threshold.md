@@ -30,7 +30,8 @@ in the grayscale image as seen below:
 |                                                                        |                                                                |                                                                        |
 |------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
 | <figure>
- <img src="https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialNorm.jpg"
+![](https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialNorm.jpg)
+ <img src="![](https://raw.githubusercontent.com/wiki/fiesta-tud/FIESTA/images/ThresholdTutorialNorm.jpg)"
  width="350" />
  <figcaption aria-hidden="true">ThresholdTutorialNorm.jpg</figcaption>
  </figure>                                                               | <figure>
