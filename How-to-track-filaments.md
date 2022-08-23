@@ -18,11 +18,11 @@ This tutorial will describe on how to track filaments in FIESTA:
     parameters for connecting filaments. *Note: Molecules and Filaments
     have their own tab for the connecting parameters.*
 
-3.  The [maximum velocity](Configuration#Maximum_Velocity "wikilink")
+3.  The [maximum velocity](Configuration#Maximum-Velocity "wikilink")
     must exceed the expected velocity of the filaments otherwise tracks
     could be split if their frame-to-frame velocity is lower than the
     [max. Velocity
-    parameter](Configuration#Maximum_Velocity "wikilink").
+    parameter](Configuration#Maximum-Velocity "wikilink").
 
 4.  Adjust the [weights](Configuration#Weights "wikilink") for the
     connecting parameters to account for the type of motion (e.g.
@@ -34,14 +34,14 @@ This tutorial will describe on how to track filaments in FIESTA:
 5.  In a post-processing step FIESTA will automatically merge tracks of
     filaments that belong together (e.g. filaments disappears for one
     frame). All tracks with a length smaller than the [Minimum
-    Length](Configuration#Minimum_Length "wikilink") parameter will be
+    Length](Configuration#Minimum-Length "wikilink") parameter will be
     deleted (after connecting of tracks). The [Maximum
-    Break](Configuration#Maximum_Break "wikilink") specifies how long
+    Break](Configuration#Maximum-Break "wikilink") specifies how long
     molecules can disappear for their two tracks (before disappearing
     and after reappearing) to be merged (densely labeled filaments do
     not blink like molecules). If two or more tracks are to be merged
     the angle between two tracks has to be smaller than the [Maximum
-    Angle](Configuration#Minimum_Length "wikilink") parameter. If more
+    Angle](Configuration#Minimum-Length "wikilink") parameter. If more
     than two tracks have to be considered FIESTA will choose the two
     tracks with the smallest angle.
 
