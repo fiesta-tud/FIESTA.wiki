@@ -58,7 +58,7 @@ will adopted for this photobleaching. Here, the threshold value for the
 individual frames will be calculated in relation to the mean intensity
 of the whole image:
 
-|Beginning|Middle|End|
+|Beginning|Middle|%nbsp End|
 |---|---|---|
 | [[images/ThresholdTutorialNormBegin.jpg]] | [[images/ThresholdTutorialNormMiddle.jpg]] | [[images/ThresholdTutorialNormEnd.jpg]] |
 | | | |
