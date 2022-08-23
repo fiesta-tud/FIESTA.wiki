@@ -51,25 +51,20 @@ developed and tested in MATLAB 2018a.*
     of the center panel or go to a specific image by entering the frame
     number in the textbox (top right of the center panel).
 6.  Change to threshold mode
-    <img src="bThresholdMode.png" title="bThresholdMode.png" width="20"
-    alt="bThresholdMode.png" /> and adjust threshold via the slider in
+    [[images/bThresholdMode.png]] and adjust threshold via the slider in
     the left panel or enter threshold value in the textbox below the
     slider.
 7.  You can verify the threshold by changing to the normal grayscale
-    mode <img src="bNormalMode.png" title="bNormalMode.png" width="20"
-    alt="bNormalMode.png" /> and checking if patches in the threshold
+    mode [[images/bNormalMode.png]] and checking if patches in the threshold
     image correspond to actual objects.
     ***Check:** [How to set a good
     threshold](How-to-set-a-good-threshold "wikilink")*
 8.  *Choose regions for tracking (freehand
-    <img src="bFreehandRegion.png" title="bFreehandRegion.png" width="20"
-    alt="bFreehandRegion.png" /> or rectangle
-    <img src="bRectRegion.png" title="bRectRegion.png" width="20"
-    alt="bRectRegion.png" />). (optional)
-    **Hint:** Choose regions via the mximum projection (View \> Maximum)
+    [[images/bFreehandRegion.png]] or rectangle
+    [[images/bRectRegion.png]]). (optional)
+    **Hint:** Choose regions via the maximum projection (View \> Maximum)
     in the normal mode
-    <img src="bNormalMode.png" title="bNormalMode.png" width="20"
-    alt="bNormalMode.png" />*
+    [[images/bNormalMode.png]]*
 9.  Check configuration via the menu (Options \>
     [Configuration](Configuration "wikilink")) or by clicking on the
     'Check Configuration' button in the right panel.
