@@ -90,13 +90,11 @@ developed and tested in MATLAB 2018a.*
 
 ## Tutorials
 
-- [How to set a good threshold](How_to_set_a_good_threshold "wikilink")
-- [How to track single particles or
-  molecules](How_to_track_single_particles_or_molecules "wikilink")
-- [How to track filaments](How_to_track_filaments "wikilink")
-- [How to correct for drift](How_to_correct_for_drift "wikilink")
-- [Dual color tracking with color offset
-  correction](Dual_color_tracking_with_color_offset_correction "wikilink")
+- [How to set a good threshold](How-to-set-a-good-threshold "wikilink")
+- [How to track single particles or molecules](How-to-track-single-particles-or-molecules "wikilink")
+- [How to track filaments](How-to-track-filaments "wikilink")
+- [How to correct for drift](How-to-correct-for-drift "wikilink")
+- [Dual color tracking with color offset correction](Dual-color-tracking-with-color-offset-correction "wikilink")
 
 
 
