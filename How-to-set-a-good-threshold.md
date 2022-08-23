@@ -109,28 +109,5 @@ positives:
 |---|---|---|
 | [[images/ThresholdTutorialDualIntensityNorm.jpg]] | [[images/ThresholdTutorialDualIntensityGlobal.jpg]] | [[images/ThresholdTutorialDualIntensityRegional.jpg]] |
 
-|                                                                        |                                                                          |                                                                            |
-|------------------------------------------------------------------------|--------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| <figure>
- <img src="ThresholdTutorialDualIntensityNorm.jpg"
- title="ThresholdTutorialDualIntensityNorm.jpg" width="350"
- alt="ThresholdTutorialDualIntensityNorm.jpg" />
- <figcaption
- aria-hidden="true">ThresholdTutorialDualIntensityNorm.jpg</figcaption>
- </figure>                                                               | <figure>
-                                                                          <img src="ThresholdTutorialDualIntensityGlobal.jpg"
-                                                                          title="ThresholdTutorialDualIntensityGlobal.jpg" width="350"
-                                                                          alt="ThresholdTutorialDualIntensityGlobal.jpg" />
-                                                                          <figcaption
-                                                                          aria-hidden="true">ThresholdTutorialDualIntensityGlobal.jpg</figcaption>
-                                                                          </figure>                                                                 | <figure>
-                                                                                                                                                     <img src="ThresholdTutorialDualIntensityRegional.jpg"
-                                                                                                                                                     title="ThresholdTutorialDualIntensityRegional.jpg" width="350"
-                                                                                                                                                     alt="ThresholdTutorialDualIntensityRegional.jpg" />
-                                                                                                                                                     <figcaption
-                                                                                                                                                     aria-hidden="true">ThresholdTutorialDualIntensityRegional.jpg</figcaption>
-                                                                                                                                                     </figure>                                                                   |
-| Grayscale Image                                                        | Global Threshold Image for bright probes                                 | Threshold Image for regions                                                |
-
 *Note that all objects outside of the regions are removed from the
 threshold image during image analysis.*
