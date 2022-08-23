@@ -1,5 +1,3 @@
-<!-- --- title: My page title -->
-
 # Welcome to the home of FIESTA
 
 ### a Fluorescence Image Evaluation Software for Tracking and Analysis developed in [MATLAB](http://www.mathworks.com). 
