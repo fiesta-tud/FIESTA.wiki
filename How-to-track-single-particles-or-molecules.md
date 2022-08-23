@@ -17,7 +17,7 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
     parameters for connecting molecules. *Note: Filaments have their own
     tab for the connecting parameters.*
 
-3.  The [maximum velocity](Configuration#Maximum_Velocity "wikilink")
+3.  The [maximum velocity](Configuration#Maximum-Velocity "wikilink")
     must exceed the expected velocity of the molecules otherwise tracks
     could be split if their frame-to-frame velocity is higher than the
     [max. Velocity parameter](Configuration#Maximum_Velocity "wikilink").
