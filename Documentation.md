@@ -59,9 +59,9 @@ developed and tested in MATLAB 2018a.*
 7.  You can verify the threshold by changing to the normal grayscale
     mode <img src="bNormalMode.png" title="bNormalMode.png" width="20"
     alt="bNormalMode.png" /> and checking if patches in the threshold
-    image correspong to actual objects.
+    image correspond to actual objects.
     ***Check:** [How to set a good
-    threshold](How_to_set_a_good_threshold "wikilink")*
+    threshold](How-to-set-a-good-threshold "wikilink")*
 8.  *Choose regions for tracking (freehand
     <img src="bFreehandRegion.png" title="bFreehandRegion.png" width="20"
     alt="bFreehandRegion.png" /> or rectangle
