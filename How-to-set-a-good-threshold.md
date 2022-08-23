@@ -25,6 +25,8 @@ Panel](Graphical_User_Interface#Scale-bar_Panel "wikilink"). Find a good
 threshold where the binary image includes all objects that are visible
 in the grayscale image as seen below:
 
+[[images/ThresholdTutorialNorm.jpg]]
+
 |                                                                        |                                                                |                                                                        |
 |------------------------------------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------|
 | <figure>
