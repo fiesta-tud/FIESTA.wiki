@@ -26,7 +26,7 @@ authenticate yourself to proceed with the installation.*
 1.  Download source code in the compressed
     [FIESTA(source).zip](https://cloudstore.zih.tu-dresden.de/index.php/s/EQGzPd7Z2arYDBd)
     archive.
-2.  Extract files to folder e.g. C:\FIESTA.
+2.  Extract files to your user folder e.g. C:\users\name\FIESTA.
 3.  Start Fiesta.m using the MATLAB command Fiesta, the run button in
     the MATLAB editor or via the context menu. *Make sure that the
     current MATLAB working directory is set to the FIESTA folder.*
