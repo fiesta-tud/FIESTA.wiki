@@ -11,23 +11,24 @@ You can help to improve FIESTA by become a contributor, developing [code](https:
 ### [Download FIESTA now](#Downloads)
 
 ## News 
-* 2022-06-14 - The hosting platform for FIESTA at TU-Dresden was shut down, therefore we switched hosting of the project to the GitHub repository.
-* 2019-07-23 - Update to Matlab 2018a and release of 1.6.0, which includes the data analysis for single molecular motor proteins as described in [Biophysical Journal, Volume 113, Issue 11](https://www.cell.com/biophysj/fulltext/S0006-3495(17)31036-6)
-* 2015-08-19 - Update to MATLAB 2015a and release of 1.04.0000 
-* 2015-07-02 - Extended update to 1.03.0002 (no new MCR!) 
-* 2014-11-28 - Update to MATLAB 2014b and release of 1.03.0000 
-* 2013-09-30 - Update to MATLAB 2013b and release of 1.02.0000 
-* 2012-04-16 - Update to MATLAB 2012a and release of 1.01.0000 
-* 2011-06-09 - The publication of the filament tracking algorithm realized in FIESTA is now available in the [Biophysical Journal, Volume 100, Issue 11](http://www.cell.com/biophysj/fulltext/S0006-3495%2811%2900467-X)  
+- 2022-06-14 - The hosting platform for FIESTA at TU-Dresden was shut down, therefore we switched hosting of the project to the GitHub repository.
+- 2019-07-23 - Update to Matlab 2018a and release of 1.6.0, which includes the data analysis for single molecular motor proteins as described in [Biophysical Journal, Volume 113, Issue 11](https://www.cell.com/biophysj/fulltext/S0006-3495(17)31036-6)
+- 2015-08-19 - Update to MATLAB 2015a and release of 1.04.0000 
+- 2015-07-02 - Extended update to 1.03.0002 (no new MCR!) 
+- 2014-11-28 - Update to MATLAB 2014b and release of 1.03.0000 
+- 2013-09-30 - Update to MATLAB 2013b and release of 1.02.0000 
+- 2012-04-16 - Update to MATLAB 2012a and release of 1.01.0000 
+- 2011-06-09 - The publication of the filament tracking algorithm realized in FIESTA is now available in the [Biophysical Journal, Volume 100, Issue 11](http://www.cell.com/biophysj/fulltext/S0006-3495%2811%2900467-X)  
 
 ## Documentation 
-* What you need to know about image processing using FIESTA 
-* [Installing FIESTA](Documentation#Installing-FIESTA "wikilink") 
-* [Installing FIESTA](Documentation#Installing-FIESTA "wikilink") 
-* [Getting started with FIESTA](Documentation#Getting-started-with-FIESTA "wikilink")
-* [[Documentation#Tutorials|Tutorials]] 
-* [[Documentation#Frequently Asked Questions|Frequently Asked Questions]] 
-* [[Contact Information]]  
+- What you need to know about image processing using FIESTA
+- [Installing FIESTA](Documentation#Installing_FIESTA "wikilink")
+- [Getting started with
+  FIESTA](Documentation#Getting_started_with_FIESTA "wikilink")
+- [Tutorials](Documentation#Tutorials "wikilink")
+- [Frequently Asked
+  Questions](Documentation#Frequently_Asked_Questions "wikilink")
+- [Contact Information](Contact_Information "wikilink")
 
 ## Downloads
 ### [Windows(64-bit)](https://cloudstore.zih.tu-dresden.de/index.php/s/74WVl8g3LymKlcn)
