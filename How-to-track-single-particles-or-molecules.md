@@ -1,5 +1,6 @@
-![](images/ConfigOnlyMolecules.jpg "ConfigOnlyMolecules.jpg") This tutorial
-will describe on how to track molecules or particles in FIESTA:
+This tutorial will describe on how to track molecules or particles in FIESTA:
+
+[[images/ConfigOnlyMolecules.jpg]]
 
 1.  FIESTA determines the type of object to be tracked via the [area
     threshold](Configuration#Area "wikilink") specified in the
