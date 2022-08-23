@@ -50,7 +50,7 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
     present within one patch of the threshold image. FIESTA will only
     look for a certain number of image maxima (specified by [Maximum
     Number of
-    functions](Configuration#Model_only_molecules "wikilink"))
+    functions](Configuration#Model-only-molecules "wikilink"))
     within one patch. The molecules will then be fitted by a sum of
     two-dimensional Gaussian functions.
 
