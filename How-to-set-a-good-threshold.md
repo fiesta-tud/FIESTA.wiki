@@ -65,70 +65,7 @@ of the whole image:
 | [[images/ThresholdTutorialConstantBegin.jpg]] | [[images/ThresholdTutorialConstantMiddle.jpg]] | [[images/ThresholdTutorialConstantEnd.jpg]] |
 | | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity** | |
 | [[images/ThresholdTutorialRelativeBegin.jpg]] | [[images/ThresholdTutorialRelativeMiddle.jpg]] | [[images/ThresholdTutorialRelativeEnd.jpg]] |
-| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity** | |
-
-|                                                                    |                                                                                                      |                                                                          |
-|--------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Beginning                                                          | Middle                                                                                               | End                                                                      |
-| <figure>
- <img src="ThresholdTutorialNormBegin.jpg"
- title="ThresholdTutorialNormBegin.jpg" width="350"
- alt="ThresholdTutorialNormBegin.jpg" />
- <figcaption
- aria-hidden="true">ThresholdTutorialNormBegin.jpg</figcaption>
- </figure>                                                           | <figure>
-                                                                      <img src="ThresholdTutorialNormMiddle.jpg"
-                                                                      title="ThresholdTutorialNormMiddle.jpg" width="350"
-                                                                      alt="ThresholdTutorialNormMiddle.jpg" />
-                                                                      <figcaption
-                                                                      aria-hidden="true">ThresholdTutorialNormMiddle.jpg</figcaption>
-                                                                      </figure>                                                                                             | <figure>
-                                                                                                                                                                             <img src="ThresholdTutorialNormEnd.jpg"
-                                                                                                                                                                             title="ThresholdTutorialNormEnd.jpg" width="350"
-                                                                                                                                                                             alt="ThresholdTutorialNormEnd.jpg" />
-                                                                                                                                                                             <figcaption aria-hidden="true">ThresholdTutorialNormEnd.jpg</figcaption>
-                                                                                                                                                                             </figure>                                                                 |
-|                                                                    | Grayscale Images                                                                                     |                                                                          |
-| <figure>
- <img src="ThresholdTutorialConstantBegin.jpg"
- title="ThresholdTutorialConstantBegin.jpg" width="350"
- alt="ThresholdTutorialConstantBegin.jpg" />
- <figcaption
- aria-hidden="true">ThresholdTutorialConstantBegin.jpg</figcaption>
- </figure>                                                           | <figure>
-                                                                      <img src="ThresholdTutorialConstantMiddle.jpg"
-                                                                      title="ThresholdTutorialConstantMiddle.jpg" width="350"
-                                                                      alt="ThresholdTutorialConstantMiddle.jpg" />
-                                                                      <figcaption
-                                                                      aria-hidden="true">ThresholdTutorialConstantMiddle.jpg</figcaption>
-                                                                      </figure>                                                                                             | <figure>
-                                                                                                                                                                             <img src="ThresholdTutorialConstantEnd.jpg"
-                                                                                                                                                                             title="ThresholdTutorialConstantEnd.jpg" width="350"
-                                                                                                                                                                             alt="ThresholdTutorialConstantEnd.jpg" />
-                                                                                                                                                                             <figcaption
-                                                                                                                                                                             aria-hidden="true">ThresholdTutorialConstantEnd.jpg</figcaption>
-                                                                                                                                                                             </figure>                                                                 |
-|                                                                    | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity** |                                                                          |
-| <figure>
- <img src="ThresholdTutorialRelativeBegin.jpg"
- title="ThresholdTutorialRelativeBegin.jpg" width="350"
- alt="ThresholdTutorialRelativeBegin.jpg" />
- <figcaption
- aria-hidden="true">ThresholdTutorialRelativeBegin.jpg</figcaption>
- </figure>                                                           | <figure>
-                                                                      <img src="ThresholdTutorialRelativeMiddle.jpg"
-                                                                      title="ThresholdTutorialRelativeMiddle.jpg" width="350"
-                                                                      alt="ThresholdTutorialRelativeMiddle.jpg" />
-                                                                      <figcaption
-                                                                      aria-hidden="true">ThresholdTutorialRelativeMiddle.jpg</figcaption>
-                                                                      </figure>                                                                                             | <figure>
-                                                                                                                                                                             <img src="ThresholdTutorialRelativeEnd.jpg"
-                                                                                                                                                                             title="ThresholdTutorialRelativeEnd.jpg" width="350"
-                                                                                                                                                                             alt="ThresholdTutorialRelativeEnd.jpg" />
-                                                                                                                                                                             <figcaption
-                                                                                                                                                                             aria-hidden="true">ThresholdTutorialRelativeEnd.jpg</figcaption>
-                                                                                                                                                                             </figure>                                                                 |
-|                                                                    | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity** |                                                                          |
+| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity**| |                                                                     
 
 ## Threshold Filter
 
