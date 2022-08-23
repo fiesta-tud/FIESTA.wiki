@@ -1,4 +1,4 @@
-__NOTOC__FIESTA determines the initial location of objects (type and
+FIESTA determines the initial location of objects (type and
 feature) according to the threshold image that can be accessed via the
 <img src="bThresholdMode.png" title="bThresholdMode.png" width="20"
 alt="bThresholdMode.png" /> button. Therefore, setting a good threshold
