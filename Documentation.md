@@ -46,7 +46,7 @@ developed and tested in MATLAB 2018a.*
 3.  Enter plane time difference (only for TIFF files) and pixel size in
     nm.!
 4.  You can adjust contrast in the normal grayscale mode
-    [[bNormalMode.png]] with the sliders in the left panel.
+    [[images/bNormalMode.png]] with the sliders in the left panel.
 5.  Scroll through the images in your stack with the slider on the top
     of the center panel or go to a specific image by entering the frame
     number in the textbox (top right of the center panel).
