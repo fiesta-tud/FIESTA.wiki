@@ -20,7 +20,7 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
 3.  The [maximum velocity](Configuration#Maximum-Velocity "wikilink")
     must exceed the expected velocity of the molecules otherwise tracks
     could be split if their frame-to-frame velocity is higher than the
-    [max. Velocity parameter](Configuration#Maximum_Velocity "wikilink").
+    [max. Velocity parameter](Configuration#Maximum-Velocity "wikilink").
 
 4.  Adjust the [weights](Configuration#Weights "wikilink") for the
     connecting parameters to account for the type of motion (e.g.
@@ -29,20 +29,20 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
     more molecules/tracks can be connected (within the limits of the
     maximum velocity). When using stable probes that do not blink you
     can [enable the intensity
-    weights](Configuration#Use_Intensity_only_molecules "wikilink")
+    weights](Configuration#Use-Intensity-only-molecules "wikilink")
     for improved connecting. *Note: The sum of all weights has to equal
     100%.*
 
 5.  In a post-processing step FIESTA will automatically merge tracks of
     molecules that belong together (e.g. molecule disappears for one
     frame). All tracks with a length smaller than the [Minimum
-    Length](Configuration#Minimum_Length "wikilink") parameter will be
+    Length](Configuration#Minimum-Length "wikilink") parameter will be
     deleted (after connecting of tracks). The [Maximum
-    Break](Configuration#Maximum_Break "wikilink") specifies how long
+    Break](Configuration#Maximum-Break "wikilink") specifies how long
     molecules can disappear for their two tracks (before disappearing
     and after reappearing) to be merged. If two or more tracks are to be
     merged the angle between two tracks has to be smaller than the
-    [Maximum Angle](Configuration#Minimum_Length "wikilink") parameter.
+    [Maximum Angle](Configuration#Minimum-Length "wikilink") parameter.
     If more than two tracks have to be considered FIESTA will choose the
     two tracks with the smallest angle.
 
@@ -55,7 +55,7 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
     two-dimensional Gaussian functions.
 
 7.  FIESTA can track molecules using different [Gaussian based
-    models](How_to_track_single_particles_or_molecules#Models_for_tracking_single_molecules_and_particles "wikilink").
+    models](How-to-track-single-particles-or-molecules#Models-for-tracking-single-molecules-and-particles "wikilink").
     With the
     [drop-down-menu](Configuration#Model-only-molecules "wikilink")
     you can choose which model to apply to the data: symmetric
