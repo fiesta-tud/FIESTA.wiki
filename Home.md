@@ -23,11 +23,9 @@ You can help to improve FIESTA by become a contributor, developing [code](https:
 ## Documentation 
 - What you need to know about image processing using FIESTA
 - [Installing FIESTA](Documentation#Installing_FIESTA "wikilink")
-- [Getting started with
-  FIESTA](Documentation#Getting_started_with_FIESTA "wikilink")
+- [Getting started with FIESTA](Documentation#Getting_started_with_FIESTA "wikilink")
 - [Tutorials](Documentation#Tutorials "wikilink")
-- [Frequently Asked
-  Questions](Documentation#Frequently_Asked_Questions "wikilink")
+- [Frequently Asked Questions](Documentation#Frequently-Asked-Questions "wikilink")
 - [Contact Information](Contact-Information "wikilink")
 
 ## Downloads
