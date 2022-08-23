@@ -86,34 +86,9 @@ Filter](Configuration#Filter_for_thresholding "wikilink") setting for
 tracking is set to **average before**. The following images compare the
 three different filter for low SNR images (simulated filaments):
 
-|                                                                 |                                                                                      |                                                                                                |                                                                                              |
-|-----------------------------------------------------------------|--------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
-| <figure>
- <img src="ThresholdTutorialFilterNorm.jpg"
- title="ThresholdTutorialFilterNorm.jpg" width="350"
- alt="ThresholdTutorialFilterNorm.jpg" />
- <figcaption
- aria-hidden="true">ThresholdTutorialFilterNorm.jpg</figcaption>
- </figure>                                                        | <figure>
-                                                                   <img src="ThresholdTutorialFilterNone.jpg"
-                                                                   title="ThresholdTutorialFilterNone.jpg" width="350"
-                                                                   alt="ThresholdTutorialFilterNone.jpg" />
-                                                                   <figcaption
-                                                                   aria-hidden="true">ThresholdTutorialFilterNone.jpg</figcaption>
-                                                                   </figure>                                                                             | <figure>
-                                                                                                                                                          <img src="ThresholdTutorialFilterAverage.jpg"
-                                                                                                                                                          title="ThresholdTutorialFilterAverage.jpg" width="350"
-                                                                                                                                                          alt="ThresholdTutorialFilterAverage.jpg" />
-                                                                                                                                                          <figcaption
-                                                                                                                                                          aria-hidden="true">ThresholdTutorialFilterAverage.jpg</figcaption>
-                                                                                                                                                          </figure>                                                                                       | <figure>
-                                                                                                                                                                                                                                                           <img src="ThresholdTutorialFilterSmooth.jpg"
-                                                                                                                                                                                                                                                           title="ThresholdTutorialFilterSmooth.jpg" width="350"
-                                                                                                                                                                                                                                                           alt="ThresholdTutorialFilterSmooth.jpg" />
-                                                                                                                                                                                                                                                           <figcaption
-                                                                                                                                                                                                                                                           aria-hidden="true">ThresholdTutorialFilterSmooth.jpg</figcaption>
-                                                                                                                                                                                                                                                           </figure>                                                                                     |
-| Grayscale Image                                                 | [Threshold Filter](Configuration#Filter_for_thresholding "wikilink") set to **none** | [Threshold Filter](Configuration#Filter_for_thresholding "wikilink") set to **average before** | [Threshold Filter](Configuration#Filter_for_thresholding "wikilink") set to **smooth after** |
+| grayscale image | no threshold filter | average before | smooth after | 
+|---|---|---|---|
+| [[images/ThresholdTutorialFilterNorm.jpg]] | [[images/ThresholdTutorialFilterNone.jpg]] | [[images/ThresholdTutorialFilterAverage.jpg]] | [[images/ThresholdTutorialFilterSmooth.jpg]] |
 
 *Note that the filter is only applied to the the threshold image and
 does not change the actual image data.*
