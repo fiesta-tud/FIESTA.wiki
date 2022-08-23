@@ -57,7 +57,7 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
 7.  FIESTA can track molecules using different [Gaussian based
     models](How_to_track_single_particles_or_molecules#Models_for_tracking_single_molecules_and_particles "wikilink").
     With the
-    [drop-down-menu](Configuration#Model_only_molecules "wikilink")
+    [drop-down-menu](Configuration#Model-only-molecules "wikilink")
     you can choose which model to apply to the data: symmetric
     two-dimensional Gaussian, stretched two-dimensional Gaussian and
     symmetric two-dimensional Gaussian with additional Gaussian Ring.
