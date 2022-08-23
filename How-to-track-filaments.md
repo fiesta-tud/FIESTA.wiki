@@ -1,5 +1,6 @@
-![](ConfigOnlyFilaments.jpg "ConfigOnlyFilaments.jpg") This tutorial
-will describe on how to track filaments in FIESTA:
+This tutorial will describe on how to track filaments in FIESTA:
+
+[[images//ConfigOnlyFilaments.jpg]]
 
 1.  FIESTA determines the type of object to be tracked via the [area
     threshold](Configuration#Area "wikilink") specified in the
