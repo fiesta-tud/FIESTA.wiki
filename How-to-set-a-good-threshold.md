@@ -61,15 +61,11 @@ of the whole image:
 |first image of stack|center image of stack|last image of stack|
 |---|---|---|
 | [[images/ThresholdTutorialNormBegin.jpg]] | [[images/ThresholdTutorialNormMiddle.jpg]] | [[images/ThresholdTutorialNormEnd.jpg]] |
-| | | |
+| | Greyscale Images | |
 | [[images/ThresholdTutorialConstantBegin.jpg]] | [[images/ThresholdTutorialConstantMiddle.jpg]] | [[images/ThresholdTutorialConstantEnd.jpg]] |
-| | | |
+| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity** | |
 | [[images/ThresholdTutorialRelativeBegin.jpg]] | [[images/ThresholdTutorialRelativeMiddle.jpg]] | [[images/ThresholdTutorialRelativeEnd.jpg]] |
-| | | |    
-
-                                                                 
-Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity**
-Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **constant intensity**
+| | Threshold Images: [Threshold Mode](Configuration#Intensity "wikilink") set to **relative intensity** | |    
 
 ## Threshold Filter
 
