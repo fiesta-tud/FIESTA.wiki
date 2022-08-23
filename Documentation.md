@@ -75,7 +75,7 @@ developed and tested in MATLAB 2018a.*
     [Configuration](Configuration "wikilink")) or by clicking on the
     'Check Configuration' button in the right panel.
     ***Check:** [How to find a good
-    configuration](How_to_find_a_good_configuration "wikilink")*
+    configuration](How-to-find-a-good-configuration "wikilink")*
 10. Add stack to local queue with the button in the right panel.
     *The right panel will change to the 'Local Queue' tab and the file
     name will apear in the list.*
