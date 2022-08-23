@@ -20,8 +20,7 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
 3.  The [maximum velocity](Configuration#Maximum_Velocity "wikilink")
     must exceed the expected velocity of the molecules otherwise tracks
     could be split if their frame-to-frame velocity is higher than the
-    [max. Velocity
-    parameter](Configuration#Maximum_Velocity "wikilink").
+    [max. Velocity parameter](Configuration#Maximum_Velocity "wikilink").
 
 4.  Adjust the [weights](Configuration#Weights "wikilink") for the
     connecting parameters to account for the type of motion (e.g.
@@ -30,7 +29,7 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
     more molecules/tracks can be connected (within the limits of the
     maximum velocity). When using stable probes that do not blink you
     can [enable the intensity
-    weights](Configuration#Use_Intensity_.28only_molecules.29 "wikilink")
+    weights](Configuration#Use_Intensity_only_molecules "wikilink")
     for improved connecting. *Note: The sum of all weights has to equal
     100%.*
 
@@ -51,14 +50,14 @@ This tutorial will describe on how to track molecules or particles in FIESTA:
     present within one patch of the threshold image. FIESTA will only
     look for a certain number of image maxima (specified by [Maximum
     Number of
-    functions](Configuration#Model_.28only_molecules.29 "wikilink"))
+    functions](Configuration#Model_only_molecules "wikilink"))
     within one patch. The molecules will then be fitted by a sum of
     two-dimensional Gaussian functions.
 
 7.  FIESTA can track molecules using different [Gaussian based
     models](How_to_track_single_particles_or_molecules#Models_for_tracking_single_molecules_and_particles "wikilink").
     With the
-    [drop-down-menu](Configuration#Model_.28only_molecules.29 "wikilink")
+    [drop-down-menu](Configuration#Model_only_molecules "wikilink")
     you can choose which model to apply to the data: symmetric
     two-dimensional Gaussian, stretched two-dimensional Gaussian and
     symmetric two-dimensional Gaussian with additional Gaussian Ring.
@@ -75,11 +74,11 @@ for tracking diffusing molecules features like direction or speed might
 not be meaningful. Therefore, diffusing particles should be tracked with
 100% Position weights and Maximum Angle of 180º.
 
-= Models for tracking single molecules and particles =
+## Models for tracking single molecules and particles ##
 
 |                                    |                                    |                                       |
 |------------------------------------|------------------------------------|---------------------------------------|
-| ![](SymGauss.jpg "SymGauss.jpg")   | ![](StrGauss.jpg "StrGauss.jpg")   | ![](RingGauss.jpg "RingGauss.jpg")    |
+| [[images/SymGauss.jpg]]   | [[images/StrGauss.jpg]]   | [[images/RingGauss.jpg]]    |
 | Symmetric two-dimensional Gaussian | Stretched two-dimensional Gaussian | Symmetric Gaussian with Gaussian Ring |
 
 
