@@ -29,14 +29,14 @@ You can help to improve FIESTA by become a contributor, developing [code](https:
 - [Contact Information](Contact-Information "wikilink")
 
 ## Downloads
-### [Windows(64-bit)](https://cloudstore.zih.tu-dresden.de/index.php/s/74WVl8g3LymKlcn)
+### [Windows(64-bit)](https://datashare.tu-dresden.de/s/detByRjaf2W95sK)
 
-### [MacOSX](https://cloudstore.zih.tu-dresden.de/index.php/s/T2ysTWmSosmwpXU)
+### [MacOSX](https://datashare.tu-dresden.de/s/pCd6ZdkFCJpz7Ab)
 _requires Mac OS X 10.11.x or above_
 
-### [Source Code](https://cloudstore.zih.tu-dresden.de/index.php/s/EQGzPd7Z2arYDBd)
+### [Source Code](https://datashare.tu-dresden.de/s/azpbdojzC2LiNYi)
 _requires MATLAB 2018a and the image processing, optimization, curve fitting, statistics and parallel computing toolbox_
 
 ## License
 FIESTA is released under the [General Public License 3.0](http://www.gnu.org/licenses/gpl-3.0-standalone.html)  
-Download the FIESTA Academic License [here](https://cloudstore.zih.tu-dresden.de/index.php/s/moNdSZL0HktTbZ2).   
+Download the FIESTA Academic License [here](https://datashare.tu-dresden.de/s/d5bzHGSSSNHYCFk).   
