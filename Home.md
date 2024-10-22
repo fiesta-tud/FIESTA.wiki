@@ -29,9 +29,9 @@ You can help to improve FIESTA by becoming a contributor, developing [code](http
 - [Contact Information](Contact-Information "wikilink")
 
 ## Downloads
-### [Windows(64-bit)](https://datashare.tu-dresden.de/s/detByRjaf2W95sK)
+### [Windows(64-bit)](https://datashare.tu-dresden.de/s/EWKZZ7fwSHCHMwN)
 
-### [MacOSX](https://datashare.tu-dresden.de/s/pCd6ZdkFCJpz7Ab)
+### [MacOSX](https://datashare.tu-dresden.de/s/ejkHkSkj4m8RMzz)
 _requires Mac OS X 10.11.x or above_
 
 ### [Source Code](https://datashare.tu-dresden.de/s/azpbdojzC2LiNYi)
