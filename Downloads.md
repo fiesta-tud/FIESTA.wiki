@@ -1,10 +1,10 @@
 #### [Windows(64-bit)](https://datashare.tu-dresden.de/s/EWKZZ7fwSHCHMwN)
 
-#### [MacOSX](https://cloudstore.zih.tu-dresden.de/index.php/s/T2ysTWmSosmwpXU)
+#### [MacOSX](https://datashare.tu-dresden.de/s/ejkHkSkj4m8RMzz)
 
 *requires Mac OS X 10.11.x or above*
 
-#### [Source Code](https://cloudstore.zih.tu-dresden.de/index.php/s/EQGzPd7Z2arYDBd)
+#### [Source Code](https://datashare.tu-dresden.de/s/azpbdojzC2LiNYi)
 
 *requires MATLAB 2018a and the image processing, optimization, curve
 fitting, statistics and parallel computing toolbox*
